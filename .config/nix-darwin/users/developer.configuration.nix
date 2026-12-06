@@ -28,6 +28,7 @@
       "microsoft-teams"
       "spotify"
       "claude-code@latest"
+      "google-chrome"
     ];
 
     brews = [
@@ -37,6 +38,7 @@
         "ffmpeg"
         "node" "ninja" "xcodegen"
         "meson" "libmtp"
+        "yt-dlp"
     ];
 
     # "none" - leaves undeclared packages alone, so the list above is additive

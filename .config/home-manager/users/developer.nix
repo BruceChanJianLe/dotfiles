@@ -16,6 +16,7 @@
     pkgs.htop-vim
     pkgs.cmake-language-server
     pkgs.neocmakelsp
+    pkgs.fzf
 
     # pkgs.gdown
     # pkgs.gh

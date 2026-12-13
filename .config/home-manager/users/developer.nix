@@ -15,12 +15,15 @@
   home.packages = [
     pkgs.htop-vim
     pkgs.cmake-language-server
-    pkgs.gdown
-    pkgs.gh
-    pkgs.yt-dlp
-    pkgs.showmethekey
-    pkgs.python3Packages.openusd
-    pkgs.herdr
+    pkgs.neocmakelsp
+
+    # pkgs.gdown
+    # pkgs.gh
+    # pkgs.yt-dlp
+    # pkgs.showmethekey
+    # pkgs.python3Packages.openusd
+    # pkgs.herdr
+
     # pkgs.micromamba
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
